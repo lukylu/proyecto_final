@@ -194,71 +194,31 @@ h2 {
     outline: none; /* Removes the focus border */
 }
 
-/* Animación gradiente estilo caja
-
-.box {
-    background: #ffffff;
-    height: 400px;
-    aspect-ratio: 1/1;
-    border-radius: 10px;
-    position: relative;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-@property --deg{
-    syntax: "<angle>";
-    inherits: true;
-    initial-value: 0deg;
-}
-
-.box::before,
-.box::after {
-    content: "";
-    position: absolute;
-    height: 100%;
-    width: 100%;
-    background: conic-gradient(
-        from var(--deg) at center,
-        #00c3ff,
-        #4d0199,
-        #6300c6,
-        #009dcd
-    );
-    border-radius: inherit;
-    z-index: -2;
-    padding: 2px;
-    animation: autoRotate 5s linear infinite;
-}
-
-.box::after {
-    filter: blur(10px);
-}
-
-@keyframes autoRotate {
-    to {
-        --deg: 360deg;
-    }
-}
-
-*/
-
-
 /* Imágenes estilo Pinterest */
 /* Pinterest-style images */
 
 .layout-container {
-    width: min(1000px, 100%); /* Responsive Width */
-    margin: 0 auto; /* Centra el diseño / Centers the layout */
-    columns: 3 300px; /* 3 columans de 300px cada una */
-    column-gap: 1em; /* Espacio entre columnas */
+    width: min(1200px, 100%);
+    margin: 0 auto;
+    display: flex;
+    gap: 16px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding: 8px 8px 16px 8px;
+    -webkit-overflow-scrolling: touch;
 }
 
-img {
+/* Cada item del carrusel */
+.layout-container > a {
+    flex: 0 0 90%;
+    max-width: 90%;
+    scroll-snap-align: center;
+}
+
+.layout-container img {
     display: block;
-    margin-bottom: 1.5em;
-    width: 100%; /* Ajusta el tamaño de la imagen de manera automática */
+    width: 100%;
+    height: auto;
     border-radius: 8px; /* Esquinas redondeadas para un aspecto más moderno */
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1), /* Sombra suave */
                 0 6px 20px rgba(0, 0, 0, 0.08); /* Sombra adicional para más profundidad */
@@ -266,11 +226,24 @@ img {
 }
 
 /* Efecto al pasar el mouse por encima */
-img:hover {
+.layout-container img:hover {
     transform: translateY(-5px); /* Levanta ligeramente la imagen */
     box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15), /* Sombra más pronunciada al hover */
                 0 8px 24px rgba(0, 0, 0, 0.12);
 }
+
+/* Tamaños responsivos para la "diapositiva" */
+@media (min-width: 600px) {
+    .layout-container > a { flex-basis: 70%; max-width: 70%; }
+}
+@media (min-width: 900px) {
+    .layout-container > a { flex-basis: 50%; max-width: 50%; }
+}
+@media (min-width: 1200px) {
+    .layout-container > a { flex-basis: 40%; max-width: 40%; }
+}
+
+/* Categorías */
 
 .category {
     display: flex;
@@ -279,8 +252,8 @@ img:hover {
     margin-bottom: 40px;
 }
 
-/* Contenedor de imagen con efecto hover
-   Image container with hover effect */
+/* Contenedor de imagen con efecto hover para las categorías
+   Image container with hover effect for categories */
 .card {
     position: relative;
     max-width: 350px;
@@ -296,8 +269,8 @@ img:hover {
     transition: 0.3s ease;
 }
 
-/* Capa oscura con texto que aparece al hover
-   Dark overlay with text that appears on hover */
+/* Capa oscura con texto que aparece al hover para las categorías
+   Dark overlay with text that appears on hover for categories */
 .overlay {
     position: absolute;
     inset: 0; /* Equivalente a top:0, right:0, bottom:0, left:0 */
@@ -317,8 +290,8 @@ img:hover {
     transition: 0.3s ease;
 }
 
-/* Efectos al pasar el cursor
-   Hover effects */
+/* Efectos al pasar el cursor para las categorías
+   Hover effects for categories */
 .card:hover .overlay {
     opacity: 1;
 }
@@ -330,4 +303,3 @@ img:hover {
 .card:hover .overlay p {
     transform: translateY(0);
 }
-

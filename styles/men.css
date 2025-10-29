@@ -1,0 +1,19 @@
+.product-container {
+
+}
+
+img {
+    display: block;
+    margin-bottom: 1.5em;
+    width: 100%; /* Ajusta el tamaño de la imagen de manera automática */
+    border-radius: 8px; /* Esquinas redondeadas para un aspecto más moderno */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1), /* Sombra suave */
+                0 6px 20px rgba(0, 0, 0, 0.08); /* Sombra adicional para más profundidad */
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Transición suave para efectos hover */
+}
+
+img:hover {
+    transform: translateY(-5px); /* Levanta ligeramente la imagen */
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15), /* Sombra más pronunciada al hover */
+                0 8px 24px rgba(0, 0, 0, 0.12);
+}

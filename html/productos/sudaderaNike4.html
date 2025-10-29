@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bambas Adidas 1 - Producto</title>
+    <link rel="stylesheet" href="/styles/products.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <main class="seccion-producto">
+        <header class="cabecera-producto">
+            <h1>Bambas Adidas 1</h1>
+            <div>
+                <a href="/html/index.html" class="boton-volver">Inicio</a>
+                <button class="marcador-favoritos" id="favorite-btn" aria-label="Guardar en favoritos">
+                    <i class="far fa-bookmark"></i> </button>
+            </div>
+        </header>
+
+        <div class="precio-producto">
+            <p class="precio">69,99€</p>
+            <p class="pagos">Desde 23,33€ mes a 3 plazos</p>
+        </div>
+        
+        <div class="contenedor-producto-pagina">
+            
+            <div class="columna-imagen">
+                <div class="imagen-principal">
+                    <img src="/images/sudaderas/sudaderaNike4.jpg" alt="Sudadera Nike 4">
+                </div>
+            </div>
+
+            <div class="columna-detalles">
+                
+                <div class="opciones-producto">
+                    <p class="titulo-opcion">Tallas disponibles</p>
+                </div>
+
+                <div class="seleccion-talla">
+                    <a href="#" class="guia-tallas">Guía de tallas</a>
+                    <div class="opciones-talla">
+                        <button class="boton-talla activa">38</button>
+                        <button class="boton-talla">39</button>
+                        <button class="boton-talla">40</button>
+                        <button class="boton-talla">41</button>
+                        <button class="boton-talla">42</button>
+                        <button class="boton-talla">43</button>
+                        <button class="boton-talla">44</button>
+                        <button class="boton-talla">45</button>
+                    </div>
+                    <div class="indicador-ajuste">
+                        <p>Fit</p>
+                        <div class="barra-indicadora">
+                            <span class="etiqueta izquierda">Small</span>
+                            <span class="etiqueta centro">True to size</span>
+                            <span class="etiqueta derecha">Large</span>
+                            <div class="marcador" style="left: 50%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="acciones-compra">
+                    <button class="boton-anadir-cesta">AÑADIR A LA CESTA</button>
+                    <button class="boton-paypal">Pagar con PayPal</button>
+                    <a href="#" class="mas-opciones">Más opciones de pago</a>
+                </div>
+
+                <div class="contenedor-acordeon">
+                    <div class="item-acordeon">
+                        <button class="cabecera-acordeon" id="header1" aria-expanded="false" aria-controls="content1">
+                            DESCRIPCIÓN
+                            <span class="icono-alternar">+</span>
+                        </button>
+                        <div class="contenido-acordeon" id="content1" aria-labelledby="header1">
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                        </div>
+                    </div>
+
+                    <div class="item-acordeon">
+                        <button class="cabecera-acordeon" id="header2" aria-expanded="false" aria-controls="content2">
+                            DETALLES
+                            <span class="icono-alternar">+</span>
+                        </button>
+                        <div class="contenido-acordeon" id="content2" aria-labelledby="header2">
+                            <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+                        </div>
+                    </div>
+
+                    <div class="item-acordeon">
+                        <button class="cabecera-acordeon" id="header3" aria-expanded="false" aria-controls="content3">
+                            ENVÍOS
+                            <span class="icono-alternar">+</span>
+                        </button>
+                        <div class="contenido-acordeon" id="content3" aria-labelledby="header3">
+                            <p>Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+    </main>
+
+    <footer class="iconos-servicio">
+        <div class="item-icono">
+            <i class="fas fa-globe"></i>
+            <p>WORLDWIDE SHIPPING</p>
+        </div>
+        <div class="item-icono">
+            <i class="fas fa-redo-alt"></i>
+            <p>EASY RETURNS</p>
+        </div>
+        <div class="item-icono">
+            <i class="fas fa-star"></i>
+            <p>HIGH QUALITY</p>
+        </div>
+        <div class="item-icono">
+            <i class="fas fa-shield-alt"></i>
+            <p>SECURE PAYMENT</p>
+        </div>
+    </footer>
+
+    <script src="/script/products.js"></script>
+</body>
+</html>
